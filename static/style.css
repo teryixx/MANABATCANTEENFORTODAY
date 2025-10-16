@@ -1,0 +1,71 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Background for login */
+.login-bg {
+  background-color: #fce7f3;
+  background-image: url("book3.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Login Page */
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-container h1 {
+  font-size: 1.8rem;
+  color: #9333ea;
+  margin-bottom: 1rem;
+}
+
+.login-container input,
+.login-container select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.login-container button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #f472b6;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background-color: #ec4899;
+}
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Scroll */
+.scroll-container::-webkit-scrollbar {
+  width: 8px;
+}
+.scroll-container::-webkit-scrollbar-thumb {
+  background-color: #a7f3d0;
+  border-radius: 4px;
+}
+.scroll-container::-webkit-scrollbar-track {
+  background: #f7fee7;
+}
